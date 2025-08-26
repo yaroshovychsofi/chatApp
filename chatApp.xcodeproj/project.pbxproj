@@ -6,6 +6,26 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		12290FAA2E4A2B2100F686F5 /* Algorithms in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FA92E4A2B2100F686F5 /* Algorithms */; };
+		12290FAD2E4A2C2500F686F5 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FAC2E4A2C2500F686F5 /* FirebaseAnalyticsIdentitySupport */; };
+		12290FAF2E4A2C2500F686F5 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FAE2E4A2C2500F686F5 /* FirebaseAuth */; };
+		12290FB12E4A2C2500F686F5 /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FB02E4A2C2500F686F5 /* FirebaseAuthCombine-Community */; };
+		12290FB32E4A2C2500F686F5 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FB22E4A2C2500F686F5 /* FirebaseCore */; };
+		12290FB52E4A2C2500F686F5 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FB42E4A2C2500F686F5 /* FirebaseCrashlytics */; };
+		12290FB72E4A2C2500F686F5 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FB62E4A2C2500F686F5 /* FirebaseFirestore */; };
+		12290FB92E4A2C2500F686F5 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FB82E4A2C2500F686F5 /* FirebaseFirestoreCombine-Community */; };
+		12290FBB2E4A2C2500F686F5 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FBA2E4A2C2500F686F5 /* FirebaseMessaging */; };
+		12290FBD2E4A2C2500F686F5 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FBC2E4A2C2500F686F5 /* FirebaseStorage */; };
+		12290FBF2E4A2C2500F686F5 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FBE2E4A2C2500F686F5 /* FirebaseStorageCombine-Community */; };
+		12290FC22E4A2C9F00F686F5 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FC12E4A2C9F00F686F5 /* SDWebImage */; };
+		12290FC42E4A2C9F00F686F5 /* SDWebImageMapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FC32E4A2C9F00F686F5 /* SDWebImageMapKit */; };
+		12290FC72E4A2CBF00F686F5 /* CombineCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = 12290FC62E4A2CBF00F686F5 /* CombineCocoa */; };
+		12ABB5732E5105AF0095E5E1 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 12ABB5722E5105AF0095E5E1 /* GoogleSignIn */; };
+		12ABB5752E5105AF0095E5E1 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 12ABB5742E5105AF0095E5E1 /* GoogleSignInSwift */; };
+		12ABB5992E5357C10095E5E1 /* SocketIO in Frameworks */ = {isa = PBXBuildFile; productRef = 12ABB5982E5357C10095E5E1 /* SocketIO */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		12A36CCC2E3CF9BC001098F9 /* chatApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = chatApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -14,7 +34,7 @@
 		12A36CDE2E3CF9BF001098F9 /* Exceptions for "chatApp" folder in "chatApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Info.plist,
+				Config/Info.plist,
 			);
 			target = 12A36CCB2E3CF9BC001098F9 /* chatApp */;
 		};
@@ -36,6 +56,23 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				12290FBF2E4A2C2500F686F5 /* FirebaseStorageCombine-Community in Frameworks */,
+				12290FBB2E4A2C2500F686F5 /* FirebaseMessaging in Frameworks */,
+				12290FC42E4A2C9F00F686F5 /* SDWebImageMapKit in Frameworks */,
+				12ABB5752E5105AF0095E5E1 /* GoogleSignInSwift in Frameworks */,
+				12290FAD2E4A2C2500F686F5 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				12290FB92E4A2C2500F686F5 /* FirebaseFirestoreCombine-Community in Frameworks */,
+				12ABB5992E5357C10095E5E1 /* SocketIO in Frameworks */,
+				12ABB5732E5105AF0095E5E1 /* GoogleSignIn in Frameworks */,
+				12290FBD2E4A2C2500F686F5 /* FirebaseStorage in Frameworks */,
+				12290FB32E4A2C2500F686F5 /* FirebaseCore in Frameworks */,
+				12290FC22E4A2C9F00F686F5 /* SDWebImage in Frameworks */,
+				12290FAF2E4A2C2500F686F5 /* FirebaseAuth in Frameworks */,
+				12290FB52E4A2C2500F686F5 /* FirebaseCrashlytics in Frameworks */,
+				12290FAA2E4A2B2100F686F5 /* Algorithms in Frameworks */,
+				12290FB12E4A2C2500F686F5 /* FirebaseAuthCombine-Community in Frameworks */,
+				12290FC72E4A2CBF00F686F5 /* CombineCocoa in Frameworks */,
+				12290FB72E4A2C2500F686F5 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +115,23 @@
 			);
 			name = chatApp;
 			packageProductDependencies = (
+				12290FA92E4A2B2100F686F5 /* Algorithms */,
+				12290FAC2E4A2C2500F686F5 /* FirebaseAnalyticsIdentitySupport */,
+				12290FAE2E4A2C2500F686F5 /* FirebaseAuth */,
+				12290FB02E4A2C2500F686F5 /* FirebaseAuthCombine-Community */,
+				12290FB22E4A2C2500F686F5 /* FirebaseCore */,
+				12290FB42E4A2C2500F686F5 /* FirebaseCrashlytics */,
+				12290FB62E4A2C2500F686F5 /* FirebaseFirestore */,
+				12290FB82E4A2C2500F686F5 /* FirebaseFirestoreCombine-Community */,
+				12290FBA2E4A2C2500F686F5 /* FirebaseMessaging */,
+				12290FBC2E4A2C2500F686F5 /* FirebaseStorage */,
+				12290FBE2E4A2C2500F686F5 /* FirebaseStorageCombine-Community */,
+				12290FC12E4A2C9F00F686F5 /* SDWebImage */,
+				12290FC32E4A2C9F00F686F5 /* SDWebImageMapKit */,
+				12290FC62E4A2CBF00F686F5 /* CombineCocoa */,
+				12ABB5722E5105AF0095E5E1 /* GoogleSignIn */,
+				12ABB5742E5105AF0095E5E1 /* GoogleSignInSwift */,
+				12ABB5982E5357C10095E5E1 /* SocketIO */,
 			);
 			productName = chatApp;
 			productReference = 12A36CCC2E3CF9BC001098F9 /* chatApp.app */;
@@ -107,6 +161,14 @@
 			);
 			mainGroup = 12A36CC32E3CF9BC001098F9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				12290FA82E4A2B2100F686F5 /* XCRemoteSwiftPackageReference "swift-algorithms" */,
+				12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				12290FC02E4A2C9F00F686F5 /* XCRemoteSwiftPackageReference "SDWebImage" */,
+				12290FC52E4A2CBF00F686F5 /* XCRemoteSwiftPackageReference "CombineCocoa" */,
+				12ABB5712E5105AF0095E5E1 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				12ABB5972E5357C10095E5E1 /* XCRemoteSwiftPackageReference "socket.io-client-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 12A36CCD2E3CF9BC001098F9 /* Products */;
 			projectDirPath = "";
@@ -143,14 +205,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = chatApp/chatApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = WD33WT4A46;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = chatApp/Info.plist;
+				INFOPLIST_FILE = chatApp/Config/Info.plist;
+				INFOPLIST_KEY_NSContactsUsageDescription = "This app requires access to your contacts to help you find friends.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -158,7 +222,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "-.chatApp";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonechkoyaroshovuch.chatApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -171,14 +235,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = chatApp/chatApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = WD33WT4A46;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = chatApp/Info.plist;
+				INFOPLIST_FILE = chatApp/Config/Info.plist;
+				INFOPLIST_KEY_NSContactsUsageDescription = "This app requires access to your contacts to help you find friends.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -186,7 +252,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "-.chatApp";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonechkoyaroshovuch.chatApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -335,6 +401,145 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		12290FA82E4A2B2100F686F5 /* XCRemoteSwiftPackageReference "swift-algorithms" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-algorithms.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.1;
+			};
+		};
+		12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+		12290FC02E4A2C9F00F686F5 /* XCRemoteSwiftPackageReference "SDWebImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImage.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.21.1;
+			};
+		};
+		12290FC52E4A2CBF00F686F5 /* XCRemoteSwiftPackageReference "CombineCocoa" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/CombineCommunity/CombineCocoa";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.4.1;
+			};
+		};
+		12ABB5712E5105AF0095E5E1 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		12ABB5972E5357C10095E5E1 /* XCRemoteSwiftPackageReference "socket.io-client-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/socketio/socket.io-client-swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		12290FA92E4A2B2100F686F5 /* Algorithms */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FA82E4A2B2100F686F5 /* XCRemoteSwiftPackageReference "swift-algorithms" */;
+			productName = Algorithms;
+		};
+		12290FAC2E4A2C2500F686F5 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		12290FAE2E4A2C2500F686F5 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		12290FB02E4A2C2500F686F5 /* FirebaseAuthCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAuthCombine-Community";
+		};
+		12290FB22E4A2C2500F686F5 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		12290FB42E4A2C2500F686F5 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		12290FB62E4A2C2500F686F5 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		12290FB82E4A2C2500F686F5 /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		12290FBA2E4A2C2500F686F5 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		12290FBC2E4A2C2500F686F5 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		12290FBE2E4A2C2500F686F5 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FAB2E4A2C2500F686F5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+		12290FC12E4A2C9F00F686F5 /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FC02E4A2C9F00F686F5 /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+		12290FC32E4A2C9F00F686F5 /* SDWebImageMapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FC02E4A2C9F00F686F5 /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImageMapKit;
+		};
+		12290FC62E4A2CBF00F686F5 /* CombineCocoa */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12290FC52E4A2CBF00F686F5 /* XCRemoteSwiftPackageReference "CombineCocoa" */;
+			productName = CombineCocoa;
+		};
+		12ABB5722E5105AF0095E5E1 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12ABB5712E5105AF0095E5E1 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		12ABB5742E5105AF0095E5E1 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12ABB5712E5105AF0095E5E1 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		12ABB5982E5357C10095E5E1 /* SocketIO */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 12ABB5972E5357C10095E5E1 /* XCRemoteSwiftPackageReference "socket.io-client-swift" */;
+			productName = SocketIO;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 12A36CC42E3CF9BC001098F9 /* Project object */;
 }

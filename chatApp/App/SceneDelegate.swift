@@ -1,27 +1,26 @@
-//
-//  SceneDelegate.swift
-//  chatApp
-//
-//  Created by Sofia Yaroshovych on 01.08.2025.
-//
-
 import UIKit
+import FirebaseCore
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
+    private var router: Router?
 
 
-    func scene(_ scene: UIScene,
-               willConnectTo session: UISceneSession,
-               options connectionOptions: UIScene.ConnectionOptions) {
+    func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         guard let windowScene = (scene as? UIWindowScene) else { return }
-        window = UIWindow(windowScene: windowScene)
-        let root = UINavigationController(rootViewController: LoginViewController())
-        window?.rootViewController = root
-        window?.makeKeyAndVisible()
+        
+        FirebaseApp.configure()
+        
+        let window = UIWindow(windowScene: windowScene)
+        let diContainer = DIContainer()
+        
+        router = Router(window: window, diContainer: diContainer)
+        router?.start()
+        
+        self.window = window
+        window.makeKeyAndVisible()
     }
-
     func sceneDidDisconnect(_ scene: UIScene) {
         // Called as the scene is being released by the system.
         // This occurs shortly after the scene enters the background, or when its session is discarded.
